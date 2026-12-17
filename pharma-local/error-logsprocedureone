@@ -1,0 +1,152 @@
+**
+**
+gui browser error on front end after
+##
+Development (web preview only, no Tauri backend)
+
+```bash
+npm install       # install dependencies
+npm run dev       # start Vite dev server at http://localhost:1420
+```.##
+**
+[plugin:vite:css] [postcss] It looks like you're trying to use `tailwindcss` directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package, so to continue using Tailwind CSS with PostCSS you'll need to install `@tailwindcss/postcss` and update your PostCSS configuration.
+/home/Student/Documents/VSC/GST/pharma-local/src/index.css:undefined:null
+    at mt (/home/Student/Documents/VSC/GST/pharma-local/node_modules/tailwindcss/dist/lib.js:38:1643)
+    at LazyResult.runOnRoot (/home/Student/Documents/VSC/GST/pharma-local/node_modules/postcss/lib/lazy-result.js:367:16)
+    at LazyResult.runAsync (/home/Student/Documents/VSC/GST/pharma-local/node_modules/postcss/lib/lazy-result.js:296:26)
+    at async runPostCSS (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:30450:19)
+    at async compilePostCSS (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:30434:6)
+    at async compileCSS (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:30364:26)
+    at async TransformPluginContext.handler (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:29835:47)
+    at async EnvironmentPluginContainer.transform (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:8545:14)
+    at async loadAndTransform (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:20157:26)
+    at async viteTransformMiddleware (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:20377:20)
+Click outside, press Esc key, or fix the code to dismiss.
+You can also disable this overlay by setting server.hmr.overlay to false in vite.config.ts.
+**
+**
+**
+
+**
+**
+console output of
+##
+Development (web preview only, no Tauri backend)
+
+```bash
+npm install       # install dependencies
+npm run dev       # start Vite dev server at http://localhost:1420
+```
+##
+**
+Student@computer-ThinkCentre-neo-50t-Gen-3:~$ cd Documents/VSC/GST/pharma-local/
+Student@computer-ThinkCentre-neo-50t-Gen-3:~/Documents/VSC/GST/pharma-local$ npm install       # install dependencies
+npm run dev
+
+up to date, audited 102 packages in 1s
+
+24 packages are looking for funding
+  run `npm fund` for details
+
+1 high severity vulnerability
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.
+
+> pharma-local@0.1.0 dev
+> vite
+
+
+  VITE v8.3.3  ready in 141 ms
+
+  ➜  Local:   http://localhost:1420/
+  ➜  press h + enter to show help
+1:48:32 PM [vite] (client) Pre-transform error: [postcss] It looks like you're trying to use `tailwindcss` directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package, so to continue using Tailwind CSS with PostCSS you'll need to install `@tailwindcss/postcss` and update your PostCSS configuration.
+  Plugin: vite:css
+  File: /home/Student/Documents/VSC/GST/pharma-local/src/index.css:undefined:NaN
+1:48:32 PM [vite] Internal server error: [postcss] It looks like you're trying to use `tailwindcss` directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package, so to continue using Tailwind CSS with PostCSS you'll need to install `@tailwindcss/postcss` and update your PostCSS configuration.
+  Plugin: vite:css
+  File: /home/Student/Documents/VSC/GST/pharma-local/src/index.css:undefined:NaN
+      at mt (/home/Student/Documents/VSC/GST/pharma-local/node_modules/tailwindcss/dist/lib.js:38:1643)
+      at LazyResult.runOnRoot (/home/Student/Documents/VSC/GST/pharma-local/node_modules/postcss/lib/lazy-result.js:367:16)
+      at LazyResult.runAsync (/home/Student/Documents/VSC/GST/pharma-local/node_modules/postcss/lib/lazy-result.js:296:26)
+      at async runPostCSS (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:30450:19)
+      at async compilePostCSS (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:30434:6)
+      at async compileCSS (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:30364:26)
+      at async TransformPluginContext.handler (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:29835:47)
+      at async EnvironmentPluginContainer.transform (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:8545:14)
+      at async loadAndTransform (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:20157:26)
+      at async viteTransformMiddleware (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:20377:20)
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/immodules/im-am-et.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/immodules/im-broadway.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/immodules/im-cedilla.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/immodules/im-cyrillic-translit.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/immodules/im-inuktitut.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/immodules/im-ipa.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/immodules/im-multipress.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/immodules/im-thai.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/immodules/im-ti-er.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/immodules/im-ti-et.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/immodules/im-viqr.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/immodules/im-waylandgtk.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/immodules/im-wayland.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/immodules/im-xim.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/gio-modules/libdconfsettings.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/gio-modules/libgiognomeproxy.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/gio-modules/libgiognutls.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/common/.cache/gio-modules/libgiolibproxy.so': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.a11y.applications.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.a11y.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.a11y.keyboard.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.a11y.magnifier.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.a11y.mouse.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.app-folders.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.background.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.calendar.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.datetime.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.default-applications.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.enums.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.input-sources.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.interface.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.lockdown.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.media-handling.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.notifications.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.peripherals.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.privacy.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.screensaver.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.search-providers.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.session.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.sound.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.thumbnail-cache.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.thumbnailers.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.wm.keybindings.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.desktop.wm.preferences.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.system.locale.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.system.location.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gnome.system.proxy.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gtk.Settings.ColorChooser.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gtk.Settings.EmojiChooser.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/org.gtk.Settings.FileChooser.gschema.xml': File exists
+ln: failed to create symbolic link '/home/Student/snap/code/271/.local/share/glib-2.0/schemas/10_gsettings-desktop-schemas.gschema.override': File exists
+1:50:09 PM [vite] Internal server error: [postcss] It looks like you're trying to use `tailwindcss` directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package, so to continue using Tailwind CSS with PostCSS you'll need to install `@tailwindcss/postcss` and update your PostCSS configuration.
+  Plugin: vite:css
+  File: /home/Student/Documents/VSC/GST/pharma-local/src/index.css:undefined:NaN
+      at mt (/home/Student/Documents/VSC/GST/pharma-local/node_modules/tailwindcss/dist/lib.js:38:1643)
+      at LazyResult.runOnRoot (/home/Student/Documents/VSC/GST/pharma-local/node_modules/postcss/lib/lazy-result.js:367:16)
+      at LazyResult.runAsync (/home/Student/Documents/VSC/GST/pharma-local/node_modules/postcss/lib/lazy-result.js:296:26)
+      at async runPostCSS (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:30450:19)
+      at async compilePostCSS (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:30434:6)
+      at async compileCSS (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:30364:26)
+      at async TransformPluginContext.handler (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:29835:47)
+      at async EnvironmentPluginContainer.transform (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:8545:14)
+      at async loadAndTransform (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:20157:26)
+      at async viteTransformMiddleware (file:///home/Student/Documents/VSC/GST/pharma-local/node_modules/vite/dist/node/chunks/node.js:20377:20)
+**
+**
+**
+
+**
+**
+

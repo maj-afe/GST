@@ -1,0 +1,3 @@
+[submodule "pharma-local"]
+	path = pharma-local
+	url = https://github.com/maj-afe/GST.git

@@ -1,0 +1,13 @@
+pharma-local/.git/
+pharma-local/.local-deps/
+**/node_modules/
+**/venv/
+**/.venv/
+**/dist/
+**/build/
+**/.next/
+**/*.pyc
+**/__pycache__/
+node_modules/
+src-tauri/target/
+src-tauri/.local-deps/
